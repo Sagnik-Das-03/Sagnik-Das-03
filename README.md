@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Sagnik Das</h1>
-<h3 align="center">A passionate developer with expertise in Android App Development, Web Development, and Image Processing. Currently a 7th semester B.Tech student in Computer Science and Engineering, I'm working on innovative projects and continually honing my skills to solve real-world problems through technology.</h3>
+<h3 align="center">A passionate developer with expertise in Android App Development, Web Development, and Image Processing. Currently a  B.Tech graduate in Computer Science and Engineering, I'm working on innovative projects and continually honing my skills to solve real-world problems through technology.</h3>
 
 <p align="center">I’ve successfully completed multiple projects—both individually and as part of a team—that have strengthened my software development and problem-solving abilities. My final year project, focused on image segmentation, has been accepted for presentation at the All India Seminar. I’m always eager to learn and make an impact through my work.</p>
 
