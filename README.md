@@ -8,18 +8,37 @@
   <a href="mailto:sagnik07das@gmail.com">Email</a>
 </p>
 
-I'm a software engineer working mainly in Python on retrieval-augmented generation (RAG) and natural-language database querying. Before that I built fraud detection systems for banking. I also have a background in image segmentation research and Android development.
+I build full-stack Python apps, image segmentation models and native Android apps. My main project right now is **[Budget Tracker](https://github.com/Sagnik-Das-03/BUDGET_APP)**.
 
-## Experience
+## Featured: Budget Tracker
 
-**Software Engineer** · Mar 2026 – Present
-- Led backend development of a RAG chatbot that answers questions about internal company policies
-- Built an AI-powered query builder that turns natural language into database queries, so users can retrieve data directly in the app
+<a href="https://github.com/Sagnik-Das-03/BUDGET_APP"><img src="https://raw.githubusercontent.com/Sagnik-Das-03/BUDGET_APP/HEAD/docs/screenshots/dashboard.png" alt="Budget Tracker dashboard, showing made-up demo data" width="700"/></a>
 
-**Software Engineering Consultant** · Jul 2025 – Mar 2026
-- Designed and developed banking fraud management APIs, improving the fingerprinting infrastructure behind fraud detection
-- Built customer case management and risk-scoring systems, including schema design and SQL query optimization
-- Developed and deployed backend services with Python, PostgreSQL, Flask and Redis
+**[Budget Tracker](https://github.com/Sagnik-Das-03/BUDGET_APP)** is a personal finance app that runs on your own computer, built with FastAPI, React, TypeScript and SQLite, with a Kotlin Android app.
+
+- Month-end forecasts, unusual spending alerts, and automatic detection of bills and subscriptions
+- Two-way Google Sheets sync that shows conflicts instead of silently overwriting them
+- CSV and PDF bank statement import
+- Optional AI features that run on small local models, with no cloud or API key
+
+## More Projects
+
+**Machine learning**
+
+| Repo | What it is | Built with |
+|---|---|---|
+| [Unet-LandCover](https://github.com/Sagnik-Das-03/Unet-LandCover) | Land cover segmentation of satellite images with smooth patch blending, reaching 70% IoU | Python, TensorFlow, U-Net |
+| [UnetGanModelsExperiments](https://github.com/Sagnik-Das-03/UnetGanModelsExperiments) | Experiments combining GANs and attention U-Nets for lung segmentation | Python, TensorFlow |
+| [HandwrittenDigitsRecognitionAPI](https://github.com/Sagnik-Das-03/HandwrittenDigitsRecognitionAPI) | API that predicts a handwritten digit from an uploaded image | Python, Flask, TensorFlow |
+
+**Android and Kotlin**
+
+| Repo | What it is | Built with |
+|---|---|---|
+| [RecipeApp](https://github.com/Sagnik-Das-03/RecipeApp) | Palate Craft, a recipe app with offline storage ([demo](https://youtu.be/yFjcq3KP9xM)) | Jetpack Compose, Retrofit, Room |
+| [WeatherApp](https://github.com/Sagnik-Das-03/WeatherApp) | Weather app that uses your location ([demo](https://youtu.be/DyCkm0jojz4)) | Jetpack Compose, Hilt |
+| [MAP-ME](https://github.com/Sagnik-Das-03/MAP-ME) | Create maps and save places as markers ([demo](https://youtu.be/NjA_heloCZ4)) | Kotlin, Google Maps API |
+| [EventPlatformServer](https://github.com/Sagnik-Das-03/EventPlatformServer) | Backend for an event ticketing system | Ktor, MongoDB, Koin |
 
 ## Publication
 
@@ -27,17 +46,13 @@ I'm a software engineer working mainly in Python on retrieval-augmented generati
 Sagnik Das, Biswadev Goswami, Tapas Pal, Rajesh P. Barnwal<br>
 *Journal of The Institution of Engineers (India): Series B*, 2025
 
-## Projects
-
-- **[Satellite Image Segmentation](https://github.com/Sagnik-Das-03/Unet-LandCover)**: land cover segmentation with U-Net, using smooth blending across 16 patches for better continuity. Reached 70% IoU.
-- **[Palate Craft](https://github.com/Sagnik-Das-03/RecipeApp)**: Android recipe app built with Jetpack Compose, Retrofit and the MealDB API. Offline storage with Room and scroll position preservation cut reload times by 20%.
-
 ## Tech Stack
 
 **Backend, data and cloud** (including AWS Bedrock)
 
 <p align="left">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" title="Python" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="FastAPI" title="FastAPI" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flask/flask-original.svg" alt="Flask" title="Flask" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" title="Redis" width="40" height="40"/>
@@ -71,6 +86,8 @@ Sagnik Das, Biswadev Goswami, Tapas Pal, Rajesh P. Barnwal<br>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" title="Git" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" title="Linux" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postman/postman-original.svg" alt="Postman" title="Postman" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" title="React" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" width="40" height="40"/>
 </p>
 
