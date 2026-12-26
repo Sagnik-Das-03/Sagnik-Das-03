@@ -38,7 +38,6 @@ I build full-stack Python apps, image segmentation models and native Android app
 | [RecipeApp](https://github.com/Sagnik-Das-03/RecipeApp) | Palate Craft, a recipe app with offline storage ([demo](https://youtu.be/yFjcq3KP9xM)) | Jetpack Compose, Retrofit, Room |
 | [WeatherApp](https://github.com/Sagnik-Das-03/WeatherApp) | Weather app that uses your location ([demo](https://youtu.be/DyCkm0jojz4)) | Jetpack Compose, Hilt |
 | [MAP-ME](https://github.com/Sagnik-Das-03/MAP-ME) | Create maps and save places as markers ([demo](https://youtu.be/NjA_heloCZ4)) | Kotlin, Google Maps API |
-| [EventPlatformServer](https://github.com/Sagnik-Das-03/EventPlatformServer) | Backend for an event ticketing system | Ktor, MongoDB, Koin |
 
 ## Publication
 
