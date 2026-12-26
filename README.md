@@ -13,7 +13,7 @@ I'm a software engineer at **Blueflag Security**, working mainly in Python on re
 ## Experience
 
 **Software Engineer, Blueflag Security (PhotonX Technologies)** · Mar 2026 – Present
-- Led backend development of **PolicyGPT**, a RAG chatbot that answers questions about internal company policies
+- Led backend development of a RAG chatbot that answers questions about internal company policies
 - Built an AI-powered query builder that turns natural language into database queries, so users can retrieve data directly in the app
 
 **Software Engineering Consultant, Idenza Inc.** · Jul 2025 – Mar 2026
