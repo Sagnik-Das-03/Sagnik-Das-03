@@ -27,7 +27,7 @@ I build full-stack Python apps, image segmentation models and native Android app
 
 | Repo | What it is | Built with |
 |---|---|---|
-| [Unet-LandCover](https://github.com/Sagnik-Das-03/Unet-LandCover) | Land cover segmentation of satellite images with smooth patch blending, reaching 70% IoU | Python, TensorFlow, U-Net |
+| [Unet-LandCover](https://github.com/Sagnik-Das-03/Unet-LandCover) | Land cover segmentation of satellite images with smooth patch blending | Python, TensorFlow, U-Net |
 | [UnetGanModelsExperiments](https://github.com/Sagnik-Das-03/UnetGanModelsExperiments) | Experiments combining GANs and attention U-Nets for lung segmentation | Python, TensorFlow |
 | [HandwrittenDigitsRecognitionAPI](https://github.com/Sagnik-Das-03/HandwrittenDigitsRecognitionAPI) | API that predicts a handwritten digit from an uploaded image | Python, Flask, TensorFlow |
 
@@ -42,7 +42,7 @@ I build full-stack Python apps, image segmentation models and native Android app
 ## Publication
 
 **[CT-GANet: A Fusion of GAN and UNet for CT Image Segmentation of Interstitial Lung Disease Affected Lung](https://doi.org/10.1007/s40031-025-01203-6)**<br>
-Sagnik Das, Biswadev Goswami, Tapas Pal, Rajesh P. Barnwal<br>
+Biswadev Goswami, Tapas Pal, **Sagnik Das**, Rajesh P. Barnwal<br>
 *Journal of The Institution of Engineers (India): Series B*, 2025
 
 ## Tech Stack
