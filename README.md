@@ -8,15 +8,15 @@
   <a href="mailto:sagnik07das@gmail.com">Email</a>
 </p>
 
-I'm a software engineer at **Blueflag Security**, working mainly in Python on retrieval-augmented generation (RAG) and natural-language database querying. Before that I built fraud detection systems for banking. I also have a background in image segmentation research and Android development.
+I'm a software engineer working mainly in Python on retrieval-augmented generation (RAG) and natural-language database querying. Before that I built fraud detection systems for banking. I also have a background in image segmentation research and Android development.
 
 ## Experience
 
-**Software Engineer, Blueflag Security (PhotonX Technologies)** · Mar 2026 – Present
+**Software Engineer** · Mar 2026 – Present
 - Led backend development of a RAG chatbot that answers questions about internal company policies
 - Built an AI-powered query builder that turns natural language into database queries, so users can retrieve data directly in the app
 
-**Software Engineering Consultant, Idenza Inc.** · Jul 2025 – Mar 2026
+**Software Engineering Consultant** · Jul 2025 – Mar 2026
 - Designed and developed banking fraud management APIs, improving the fingerprinting infrastructure behind fraud detection
 - Built customer case management and risk-scoring systems, including schema design and SQL query optimization
 - Developed and deployed backend services with Python, PostgreSQL, Flask and Redis
