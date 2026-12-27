@@ -8,13 +8,13 @@
   <a href="mailto:sagnik07das@gmail.com">Email</a>
 </p>
 
-I build full-stack Python apps, image segmentation models and native Android apps. My main project right now is **[Budget Tracker](https://github.com/Sagnik-Das-03/BUDGET_APP)**.
+I build full-stack Python apps, image segmentation models and native Android apps. My main project right now is **[Budget Tracker](https://github.com/Sagnik-Das-03/budget-tracker)**.
 
 ## Featured: Budget Tracker
 
-<a href="https://github.com/Sagnik-Das-03/BUDGET_APP"><img src="https://raw.githubusercontent.com/Sagnik-Das-03/BUDGET_APP/HEAD/docs/screenshots/dashboard.png" alt="Budget Tracker dashboard, showing made-up demo data" width="700"/></a>
+<a href="https://github.com/Sagnik-Das-03/budget-tracker"><img src="https://raw.githubusercontent.com/Sagnik-Das-03/budget-tracker/HEAD/docs/screenshots/dashboard.png" alt="Budget Tracker dashboard, showing made-up demo data" width="700"/></a>
 
-**[Budget Tracker](https://github.com/Sagnik-Das-03/BUDGET_APP)** is a personal finance app that runs on your own computer, built with FastAPI, React, TypeScript and SQLite, with a Kotlin Android app.
+**[Budget Tracker](https://github.com/Sagnik-Das-03/budget-tracker)** is a personal finance app that runs on your own computer, built with FastAPI, React, TypeScript and SQLite, with a Kotlin Android app.
 
 - Month-end forecasts, unusual spending alerts, and automatic detection of bills and subscriptions
 - Two-way Google Sheets sync that shows conflicts instead of silently overwriting them
